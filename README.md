@@ -27,7 +27,7 @@ All experiments were run as Kaggle notebooks (one NVIDIA T4 GPU). Each notebook 
 2. Open the notebooks on Kaggle (links above) and use *Copy & Edit*, or import the `.ipynb` files from this repository.
 3. Add the outputs of the previous notebooks as inputs (*Add Input → Your Work → Notebooks*) and run them in order with *Save & Run All*. Random seed 42 is used throughout (seeds 43 and 44 in notebook 07).
 
-Main libraries: PyTorch and torchvision, Captum, LIME, scikit-image, scikit-learn, SciPy, pandas, pydicom. The exact versions are those of the Kaggle Python image at the time of each run.
+Main libraries: PyTorch and torchvision, pytorch-grad-cam, Captum, LIME, scikit-learn, SciPy, pandas, NumPy, pydicom, Pillow and matplotlib. The exact versions are those of the Kaggle Python image at the time of each run.
 
 ## Main results (test set, seed 42)
 
